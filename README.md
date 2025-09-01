@@ -1,0 +1,2 @@
+- A desigualdade digital é uma das maiores barreiras sociais atuais. Comunidades de baixa renda e áreas periféricas têm pouco ou nenhum acesso à internet de qualidade e carecem de conhecimento digital.
+- Buscamos desenvolver uma solução. 
